@@ -1,0 +1,15 @@
+{
+  "slug": "HuHZ",
+  "name": "胡宏泽",
+  "englishName": "HuHZ",
+  "wcaId": "2021HUHO01",
+  "ccsId": "8700000000000003633",
+  "ccaId": "20107",
+  "oneId": "7889",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
