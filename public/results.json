@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-15T17:17:15.168Z",
+  "checkedAt": "2026-12-15T17:19:49.900Z",
   "profile": {
     "name": "胡宏泽",
     "englishName": "HuHZ",
@@ -3765,7 +3765,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "bootstrap-full",
+    "lastCheckMode": "idle-skip",
     "competitions": [
       {
         "id": "131",
